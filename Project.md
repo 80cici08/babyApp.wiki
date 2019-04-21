@@ -5,13 +5,13 @@ This App is for parents and friends(including relatives) to share babies' growth
 * For friends, whose relation to baby is "Other", they have only basic access to babies' images, videos, and information. But they have permission to comment on and thumb up those images and videos.
 * For admin, it can see all the user's status, including username, last login time, the number of photos and comments for every user. He can also delete users.
 #### Object details
-* "Photo Album"
+* "Photo Album" 
 When parents upload or edit the image or video, the name field is required, it will display on the left-bottom of the image. For image, both online URL and local image are allowed, while for video, only online URL is acceptable.
 By default, it will locate the browser's current location and current date. Parents can all choose the location where the photo is taken by clicking on the map or search in the search input, it will auto-complete the address.
-* "Baby Info"
+* "Baby Info" 
 When the family gets a new baby, parents can add his/her info including name, gender, birthday, weight, and height.
-* "Footprint"
+* "Footprint" 
 All the users have access to the "Footprint" page, which displays the places babies have visited.
-* "Profile"
+* "Profile" 
 Parents and friends can modify their profiles, but parents can't update their relation to the baby while friends can, for instance, changing from Uncle to God Father.
 
