@@ -8,7 +8,7 @@ This App is for parents and friends(including relatives) to share babies' growth
 * a parent user Alice/alice
 * a friend user Bob/bob
 * a built-in admin/admin  
-When testing, you can sign up within other usernames.
+When testing, you can sign up using other usernames.
 #### Object details
 * "Photo Album" 
 > When parents upload or edit the image or video, the name field is required, it will display on the left-bottom of the image. For image, both online URL and local image are allowed, while for video, only online URL is acceptable.
