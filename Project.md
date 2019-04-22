@@ -5,8 +5,8 @@ This App is for parents and friends(including relatives) to share babies' growth
 * For friends, whose relation to baby is "Other", they have only basic access to babies' images, videos, and information. But they have permission to comment on and thumb up those images and videos.
 * For admin, it can see all the user's status, including username, last login time, the number of photos and comments for every user. He can also delete users. When a user is deleted, all the photos, comments and thumbups related to him will be removed at the same time.
 #### Current users in the app
-* a parent user Mom/mom
-* a friend user Alice/alice
+* a parent user Alice/alice
+* a friend user Bob/bob
 * a built-in admin/admin  
 When testing, you can sign up within other usernames.
 #### Object details
