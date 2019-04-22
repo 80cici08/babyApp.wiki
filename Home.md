@@ -16,7 +16,7 @@ By default, it will locate the browser's current location and current date. Pare
 * "Baby Info" 
 > When the family gets a new baby, parents can add his/her information including name, gender, birthday, weight, and height.
 * "Footprint" 
-> All the users have access to the "Footprint" page, which displays the places babies have visited.
+> All the users have access to the "Footprint" page, which displays the places babies have visited. Please allow the app to access your location when logging in for the first time.
 * "Profile" 
 > Parents and friends can modify their profiles. Parents can only update email, while friends can also update their relation to the baby, for instance, changing from Uncle to God Father. By the way, username is unique and immutable， we add duplication of name verification when signing up.
 
