@@ -18,6 +18,6 @@ By default, it will locate the browser's current location and current date. Pare
 * "Footprint" 
 > All the users have access to the "Footprint" page, which displays the places babies have visited.
 * "Profile" 
-> Parents and friends can modify their profiles. Parents can only update email, while friends can also update their relation to the baby, for instance, changing from Uncle to God Father. By the way, username is unique and immutable， we add duplication of name verification when signing up.
+> Parents and friends can modify their profiles. By the way, username is unique and immutable， we add duplication of name verification when signing up.
 
 
